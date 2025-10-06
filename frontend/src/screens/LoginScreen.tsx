@@ -54,7 +54,7 @@ export default function LoginScreen({ navigation }: Props) {
 
   return (
     <View style={styles.container}>
-      <Text style={styles.title}>Escuela • Acceso</Text>
+      <Text style={styles.title}>Escuela • Accesoo</Text>
 
       <TextInput
         placeholder="Usuario"
