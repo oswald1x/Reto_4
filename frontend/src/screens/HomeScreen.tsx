@@ -21,7 +21,7 @@ export default function HomeScreen({ navigation }: Props) {
     try {
       const { data } = await api.get("/materias");
       if (data?.ok) setMaterias(data.data);
-      else Alert.alert("Error", data?.error || "No se pudieron obtener materias");
+      else Alert.alert("Error", data?.error || "No se pudieron obtener materiass");
     } catch (e: any) {
       Alert.alert("Error", e?.response?.data?.error || e.message);
     }
