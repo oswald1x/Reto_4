@@ -23,7 +23,7 @@ export default function LoginScreen({ navigation }: Props) {
 
   const onLogin = async () => {
     if (!nombre || !contrasena) {
-      showAlert("Campos requeridos", "Ingresa usuario y contraseña");
+      showAlert("Campos requeridos", "Ingresaa usuario y contraseña");
       return;
     }
     setLoading(true);
